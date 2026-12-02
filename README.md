@@ -1,0 +1,1 @@
+[![a](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201) ![a](https://make.fun/badge/tiny-checkers-01-run-20261201/Jacktt55/tiny-checkers-01-run-20261201/rank.svg) ![a](https://make.fun/badge/tiny-checkers-01-run-20261201/Jacktt55/tiny-checkers-01-run-20261201/reward.svg)
